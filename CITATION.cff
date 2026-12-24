@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this lab for teaching, study or research, please cite it using these metadata."
+title: "Who can open An's file? A hands-on lab on encryption at rest with OpenBao"
+type: software
+authors:
+  - family-names: "Nguyễn"
+    given-names: "Anh Nguyên"
+license: MIT
+repository-code: "https://github.com/thusinh1969/encryption_atrest"
+keywords:
+  - encryption at rest
+  - envelope encryption
+  - DEK
+  - KEK
+  - AES-GCM
+  - key rotation
+  - key management
+  - OpenBao
+  - Vault
+  - Python
+  - DuckDB
+  - PostgreSQL
+  - tutorial
+  - Vietnamese
+abstract: >-
+  A free, hands-on tutorial on encryption at rest using the two-layer
+  envelope encryption model (DEK/KEK) with OpenBao (the open-source Vault
+  fork), Python, DuckDB and PostgreSQL. Includes English and Vietnamese
+  notebook editions, a built-in self-check and an optional PostgreSQL
+  edition. All data is fake.

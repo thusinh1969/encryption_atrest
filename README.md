@@ -2,8 +2,8 @@
 
 # 🔐 Who can open An's file?
 
-**A hands-on lesson on protecting personal data at rest with two layers of keys**
-**using OpenBao, Python and DuckDB (or PostgreSQL).**
+**A hands-on envelope encryption (DEK/KEK) tutorial for data at rest:**
+**AES-GCM, key rotation and key management with OpenBao (the open-source Vault fork), Python, DuckDB and PostgreSQL.**
 
 [![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![OpenBao](https://img.shields.io/badge/OpenBao-2.7.4-FFB000)](https://openbao.org/)
@@ -302,6 +302,10 @@ This repository is for learning.
 ## Contributing
 
 Corrections, clearer wording and translations are welcome. Please keep the two rules of the lesson: explain every new word the first time it appears, and make every cell say why it exists and what the reader should see.
+
+## Keywords
+
+encryption at rest · envelope encryption · DEK · KEK · AES-GCM · key rotation · key management · OpenBao · Vault (open-source fork) · Python · DuckDB · PostgreSQL · Jupyter notebook · hands-on tutorial · English · Tiếng Việt
 
 ## License
 

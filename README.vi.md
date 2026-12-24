@@ -2,8 +2,8 @@
 
 # 🔐 Ai mở được hồ sơ của An?
 
-**Bài thực hành bảo vệ dữ liệu người dùng cá nhân đang lưu trong database bằng hai lớp chìa,**
-**với OpenBao, Python và DuckDB (hoặc PostgreSQL).**
+**Bài thực hành (tutorial) envelope encryption — DEK/KEK là gì, mã hóa dữ liệu lưu trữ (encryption at rest):**
+**AES-GCM, luân chuyển khóa (key rotation) và quản lý khóa với OpenBao (bản fork mã nguồn mở của Vault), Python, DuckDB và PostgreSQL.**
 
 [![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![OpenBao](https://img.shields.io/badge/OpenBao-2.7.4-FFB000)](https://openbao.org/)
@@ -280,6 +280,10 @@ Repo này để học.
 ## Đóng góp
 
 Rất hoan nghênh sửa lỗi, viết lại cho dễ hiểu hơn, và bản dịch. Xin giữ hai nguyên tắc của bài: giải thích mỗi từ mới ngay lần đầu nó xuất hiện, và mỗi ô đều nói rõ vì sao có nó và người học sẽ thấy gì.
+
+## Từ khóa
+
+mã hóa dữ liệu lưu trữ · mã hóa dữ liệu at-rest · envelope encryption · DEK · KEK · DEK KEK là gì · AES-GCM · luân chuyển khóa · key rotation · quản lý khóa · OpenBao · Vault · Python · DuckDB · PostgreSQL · Jupyter notebook · bài thực hành · hướng dẫn · tiếng Việt
 
 ## Giấy phép
 
