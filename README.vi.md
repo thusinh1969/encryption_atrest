@@ -238,6 +238,18 @@ bash teach.sh vi        # hoặc: en
 
 Đây là phần tùy chọn, bài chính không phụ thuộc vào nó.
 
+## OpenBao có nhanh không, và tốn bao nhiêu tiền?
+
+OpenBao là phần mềm mã nguồn mở, miễn phí (giấy phép Mozilla Public License 2.0, do OpenSSF thuộc Linux Foundation quản lý): không phí bản quyền, không tính tiền theo số lần gọi. Bạn trả tiền cho máy chủ và cho những người giữ chúng luôn chạy và có bản sao lưu. Và trong cách thiết kế mà bài này dạy, OpenBao hiếm khi là chỗ nghẽn: nó được hỏi **một lần cho mỗi khách** để bóc phong bì của khách đó, không phải một lần cho mỗi dòng dữ liệu, nên tải đi theo số khách đang phục vụ còn việc khóa và mở hồ sơ diễn ra ngay trong ứng dụng.
+
+- Đo trên máy 2 nhân CPU với OpenBao 2.7.4: khoảng **8.000 phong bì bóc mỗi giây** khi mỗi lần gọi bóc một phong bì (thời gian chờ thường gặp khoảng 1 phần nghìn giây), và khoảng **250.000 phong bì mỗi giây** khi mỗi lần gọi bóc 200 phong bì.
+- Với tốc độ đó, phục vụ 100 triệu khách mỗi ngày (mỗi khách một phong bì) cần trung bình khoảng 1.160 lần gọi mỗi giây — thấp hơn nhiều so với con số đo được.
+- Dịch vụ giữ chìa của đám mây thì tính tiền theo số lần gọi: với giá niêm yết 0,03 USD cho 10.000 lần gọi, 100 triệu phong bì mỗi ngày tốn khoảng 9.000 USD một tháng.
+
+Chỉ hai hàm nhỏ (`boc_chia` / `mo_boc`) nói chuyện với dịch vụ giữ chìa, nên có thể thay OpenBao bằng dịch vụ khác nếu cần.
+
+📄 **Chi tiết đầy đủ — số đo, ước lượng với một tỷ khách, và so sánh chi phí, tính năng với AWS KMS, Google Cloud KMS, Azure Key Vault:** [`OpenBao_KMS.md`](OpenBao_KMS.md)
+
 ## Trong repo có gì
 
 | Đường dẫn | Để làm gì |
@@ -256,6 +268,7 @@ bash teach.sh vi        # hoặc: en
 | `teach.sh` | Mở notebook: `bash teach.sh vi` hoặc `bash teach.sh en` |
 | `kiem_tra.sh` | Chạy trọn notebook không cần trình duyệt: `bash kiem_tra.sh vi` hoặc `bash kiem_tra.sh en` |
 | `postgresql/` | Cài đặt, đồ nghề và hướng dẫn cho bản PostgreSQL |
+| `OpenBao_KMS.md` | Độ chịu tải, chi phí và so sánh với dịch vụ giữ chìa của đám mây (English + Tiếng Việt) |
 
 ## Đã kiểm chứng gì
 

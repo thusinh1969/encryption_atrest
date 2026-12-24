@@ -260,6 +260,18 @@ bash teach.sh en        # or: vi
 
 It is optional, and the main lesson does not depend on it.
 
+## OpenBao: does it scale, and what does it cost?
+
+OpenBao is free, open-source software (Mozilla Public License 2.0, under the OpenSSF of the Linux Foundation): no licence fee, no charge per request. You pay for the machines and for the people who keep them running and backed up. And it is rarely the bottleneck in the design this lesson teaches: OpenBao is asked **once per customer** to open that customer's sealed envelope, not once per row, so its load follows the number of customers served while locking and unlocking records happens inside your app.
+
+- Measured on 2 CPU cores with OpenBao 2.7.4: about **8,000 envelopes opened per second** when one envelope is opened per request (typical wait around 1 ms), and about **250,000 envelopes per second** when 200 are opened in one request.
+- At that pace, serving 100 million customers a day (one envelope each) is about 1,160 requests per second on average — well inside the measured figure.
+- Cloud key services charge per request instead: at a list price of $0.03 per 10,000 requests, 100 million envelopes a day comes to about $9,000 a month.
+
+Only two small functions (`wrap_key` / `unwrap_key`) talk to the key service, so another service can take OpenBao's place if needed.
+
+📄 **Full details — measured numbers, the one-billion-customer estimate, and a cost and feature comparison with AWS KMS, Google Cloud KMS and Azure Key Vault:** [`OpenBao_KMS.md`](OpenBao_KMS.md)
+
 ## What is in this repository
 
 | Path | Purpose |
@@ -278,6 +290,7 @@ It is optional, and the main lesson does not depend on it.
 | `teach.sh` | Open a lesson notebook in the browser: `bash teach.sh en` or `vi` |
 | `kiem_tra.sh` | Run a whole lesson notebook without a browser: `bash kiem_tra.sh en` or `vi` |
 | `postgresql/` | Setup, helpers and guide for the PostgreSQL edition |
+| `OpenBao_KMS.md` | Scale, cost, and comparison with cloud key services (English + Tiếng Việt) |
 
 ## What has been tested
 
