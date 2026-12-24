@@ -1,0 +1,5 @@
+requests>=2.28
+cryptography>=41
+duckdb>=1.0
+jupyterlab>=4
+nbconvert>=7
